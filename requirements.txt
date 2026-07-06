@@ -1,0 +1,6 @@
+ftfy==6.1.1
+regex
+scipy
+scikit-learn
+tqdm
+yacs

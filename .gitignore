@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data, checkpoints, caches, and generated outputs
+data/
+datasets_root/
+output/
+outputs/
+cache/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.log
+
+# Large local archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
